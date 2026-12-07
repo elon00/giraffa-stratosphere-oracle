@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms giraffa_stratosphere_oracle_reentrancy_blocked
+#print axioms giraffa_stratosphere_oracle_underpaid_rejected
+#print axioms giraffa_stratosphere_oracle_zero_owner_rejected
+#print axioms giraffa_stratosphere_oracle_mint_preserves_cap
+#print axioms giraffa_stratosphere_oracle_mint_conserves_supply_diff
+end LeanVerify
